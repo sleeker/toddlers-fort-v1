@@ -1,0 +1,46 @@
+# Version control & editor state
+.git/
+.vscode/
+.idea/
+
+# Dependencies, build outputs, and caches
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+tmp/
+
+# Project-specific generated exports & heavy asset directories
+exports/
+photos/
+
+# Generated CAD outputs, renders, binaries, and archives
+*.stl
+*.STL
+*.3mf
+*.dxf
+*.DXF
+*.step
+*.STEP
+*.stp
+*.STP
+*.obj
+*.csg
+*.echo
+*.ast
+*.term
+*.deps
+*.bak
+*.scad~
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+*.zip
+*.tar.gz
